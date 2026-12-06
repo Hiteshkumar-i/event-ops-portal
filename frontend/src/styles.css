@@ -1,0 +1,33 @@
+/* Global styles for the Event Operations Portal */
+:root {
+  --lnt-navy: #0b2545;
+  --lnt-blue: #134074;
+  --lnt-accent: #e87722;
+}
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: #f4f6f9;
+}
+.app-header {
+  background: linear-gradient(90deg, var(--lnt-navy), var(--lnt-blue));
+  color: #fff;
+}
+.status-pill {
+  font-size: 0.75rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 1rem;
+  font-weight: 600;
+}
+.status-DRAFT, .status-WAITLIST { background: #e9ecef; color: #495057; }
+.status-PUBLISHED, .status-ACTIVE { background: #d1e7dd; color: #0f5132; }
+.status-ONGOING { background: #cff4fc; color: #055160; }
+.status-COMPLETED { background: #e2d9f3; color: #432874; }
+.status-CANCELLED { background: #f8d7da; color: #842029; }
+.stat-card {
+  border: none;
+  border-left: 4px solid var(--lnt-accent);
+  box-shadow: 0 1px 3px rgba(0,0,0,.08);
+}
+.table thead th { background: var(--lnt-navy); color: #fff; }
+.page-section { padding: 1.25rem; }
